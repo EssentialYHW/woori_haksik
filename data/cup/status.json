@@ -2,11 +2,11 @@
  "school": "cup",
  "ok": true,
  "message": "ok",
- "lastAttempt": "2026-11-30T19:37:18+09:00",
- "lastSuccess": "2026-11-30T19:37:18+09:00",
+ "lastAttempt": "2026-12-01T19:49:39+09:00",
+ "lastSuccess": "2026-12-01T19:49:39+09:00",
  "stats": {
-  "entries": 25,
-  "days_with_menu": 25,
-  "history_days": 40
+  "entries": 29,
+  "days_with_menu": 29,
+  "history_days": 45
  }
 }
