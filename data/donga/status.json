@@ -2,11 +2,11 @@
  "school": "donga",
  "ok": true,
  "message": "ok",
- "lastAttempt": "2026-12-10T19:22:10+09:00",
- "lastSuccess": "2026-12-10T19:22:10+09:00",
+ "lastAttempt": "2026-12-11T00:58:59+09:00",
+ "lastSuccess": "2026-12-11T00:58:59+09:00",
  "stats": {
-  "entries": 183,
-  "days_with_menu": 28,
+  "entries": 177,
+  "days_with_menu": 27,
   "history_days": 51
  }
 }
