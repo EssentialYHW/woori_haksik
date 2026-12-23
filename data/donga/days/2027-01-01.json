@@ -1,0 +1,51 @@
+{
+ "date": "2027-01-01",
+ "school": "donga",
+ "entries": [
+  {
+   "date": "2027-01-01",
+   "campus": "seunghak",
+   "restaurant": "faculty",
+   "meals": [
+    {
+     "type": "정식",
+     "items": [
+      {
+       "name": "휴무"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2027-01-01",
+   "campus": "seunghak",
+   "restaurant": "student",
+   "meals": [
+    {
+     "type": "정식",
+     "items": [
+      {
+       "name": "휴무"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2027-01-01",
+   "campus": "seunghak",
+   "restaurant": "library",
+   "meals": [
+    {
+     "type": "정식",
+     "items": [
+      {
+       "name": "휴무"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

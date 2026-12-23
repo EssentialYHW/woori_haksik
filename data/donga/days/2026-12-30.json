@@ -1,0 +1,179 @@
+{
+ "date": "2026-12-30",
+ "school": "donga",
+ "entries": [
+  {
+   "date": "2026-12-30",
+   "campus": "seunghak",
+   "restaurant": "faculty",
+   "meals": [
+    {
+     "type": "정식",
+     "items": [
+      {
+       "name": "정식",
+       "price": 7000,
+       "sides": [
+        "손두부된장국",
+        "칠리깐풍기"
+       ],
+       "extras": [
+        {
+         "label": "셀프바",
+         "items": [
+          "야채계란찜",
+          "비빔메밀국수",
+          "감자곤약조림",
+          "무말랭이무침",
+          "배추김치"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "일품",
+     "items": [
+      {
+       "name": "김치나베돈까스"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "campus": "seunghak",
+   "restaurant": "student",
+   "meals": [
+    {
+     "type": "정식",
+     "items": [
+      {
+       "name": "돼지국밥",
+       "price": 6500
+      },
+      {
+       "name": "얼큰국밥",
+       "price": 6500
+      },
+      {
+       "name": "순대국밥",
+       "price": 6500
+      },
+      {
+       "name": "뚝)등촌샤브칼국수/공기밥",
+       "price": 6500
+      },
+      {
+       "name": "계란데미함박/후리카케밥",
+       "price": 6500
+      }
+     ]
+    },
+    {
+     "type": "일품",
+     "items": [
+      {
+       "name": "훈제오리샐러드",
+       "price": 5900
+      },
+      {
+       "name": "닭가슴살샐러드",
+       "price": 5900
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "campus": "seunghak",
+   "restaurant": "library",
+   "meals": [
+    {
+     "type": "정식",
+     "items": [
+      {
+       "name": "고깃집된장찌개",
+       "price": 5000
+      },
+      {
+       "name": "고깃집된장찌개/제육비빔밥",
+       "price": 5700
+      },
+      {
+       "name": "장어덮밥",
+       "price": 5700
+      },
+      {
+       "name": "왕고구마돈까스",
+       "price": 5400
+      },
+      {
+       "name": "왕고구마돈까스/비빔막국수",
+       "price": 5900
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "campus": "gudeok-bumin",
+   "restaurant": "gudeok2",
+   "meals": [
+    {
+     "type": "정식",
+     "items": [
+      {
+       "name": "방학 중 휴무"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "campus": "gudeok-bumin",
+   "restaurant": "bumin",
+   "meals": [
+    {
+     "type": "정식",
+     "items": [
+      {
+       "name": "정식",
+       "price": 6500,
+       "sides": [
+        "차돌순두부찌개",
+        "왕교자만두",
+        "단호박샐러드"
+       ],
+       "extras": [
+        {
+         "label": "셀프바",
+         "items": [
+          "미트볼조림",
+          "브로콜리초회",
+          "배추김치",
+          "쌈무"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "일품",
+     "items": [
+      {
+       "name": "새우튀김/가라아게카레",
+       "price": 6500
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
