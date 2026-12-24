@@ -1,8 +1,8 @@
 {
  "school": "donga",
- "ok": true,
- "message": "ok",
- "lastAttempt": "2026-12-24T11:33:28+09:00",
+ "ok": false,
+ "message": "식단 페이지를 받지 못했습니다: HTTPSConnectionPool(host='www.donga.ac.kr', port=443): Read timed out. (read timeout=30)",
+ "lastAttempt": "2026-12-24T16:53:17+09:00",
  "lastSuccess": "2026-12-24T11:33:28+09:00",
  "stats": {
   "entries": 168,
