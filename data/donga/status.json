@@ -1,12 +1,12 @@
 {
  "school": "donga",
- "ok": false,
- "message": "식단 페이지를 받지 못했습니다: HTTPSConnectionPool(host='www.donga.ac.kr', port=443): Max retries exceeded with url: /community/life-info/menu (Caused by NameResolutionError(\"HTTPSConnection(host='www.donga.ac.kr', port=443): Failed to resolve 'www.donga.ac.kr' ([Errno -3] Temporary failure in name resolution)\"))",
- "lastAttempt": "2026-12-28T01:07:36+09:00",
- "lastSuccess": "2026-12-25T17:06:39+09:00",
+ "ok": true,
+ "message": "ok",
+ "lastAttempt": "2026-12-28T11:06:37+09:00",
+ "lastSuccess": "2026-12-28T11:06:37+09:00",
  "stats": {
-  "entries": 161,
-  "days_with_menu": 27,
+  "entries": 154,
+  "days_with_menu": 26,
   "history_days": 61
  }
 }
