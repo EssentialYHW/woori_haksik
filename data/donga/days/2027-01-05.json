@@ -1,0 +1,51 @@
+{
+ "date": "2027-01-05",
+ "school": "donga",
+ "entries": [
+  {
+   "date": "2027-01-05",
+   "campus": "seunghak",
+   "restaurant": "student",
+   "meals": [
+    {
+     "type": "정식",
+     "items": [
+      {
+       "name": "돼지국밥",
+       "price": 6500
+      },
+      {
+       "name": "얼큰국밥",
+       "price": 6500
+      },
+      {
+       "name": "순대국밥",
+       "price": 6500
+      },
+      {
+       "name": "뚝)치즈쫄면순두부찌개/계란후라이밥",
+       "price": 6500
+      },
+      {
+       "name": "육회비빔칼국수",
+       "price": 6900
+      }
+     ]
+    },
+    {
+     "type": "일품",
+     "items": [
+      {
+       "name": "훈제오리샐러드",
+       "price": 5900
+      },
+      {
+       "name": "케이준샐러드",
+       "price": 5900
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
