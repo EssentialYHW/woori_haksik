@@ -5,6 +5,47 @@
   {
    "date": "2027-01-06",
    "campus": "seunghak",
+   "restaurant": "faculty",
+   "meals": [
+    {
+     "type": "정식",
+     "items": [
+      {
+       "name": "정식",
+       "price": 7000,
+       "sides": [
+        "순두부찌개",
+        "탕수육*소스"
+       ],
+       "extras": [
+        {
+         "label": "셀프바",
+         "items": [
+          "비엔나메추리알조림",
+          "순대야채볶음",
+          "연근조림",
+          "치커리유자청무침",
+          "배추김치"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "일품",
+     "items": [
+      {
+       "name": "쇠고기볶음밥",
+       "price": 7500
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2027-01-06",
+   "campus": "seunghak",
    "restaurant": "student",
    "meals": [
     {
@@ -42,6 +83,94 @@
       {
        "name": "닭가슴살샐러드",
        "price": 5900
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2027-01-06",
+   "campus": "seunghak",
+   "restaurant": "library",
+   "meals": [
+    {
+     "type": "정식",
+     "items": [
+      {
+       "name": "탄탄면",
+       "price": 5000
+      },
+      {
+       "name": "탄탄면/공기밥",
+       "price": 5700
+      },
+      {
+       "name": "지코바마요덮밥",
+       "price": 5200
+      },
+      {
+       "name": "눈꽃치즈지코바마요덮밥",
+       "price": 5700
+      },
+      {
+       "name": "우삼겹부추덮밥",
+       "price": 5500
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2027-01-06",
+   "campus": "gudeok-bumin",
+   "restaurant": "gudeok2",
+   "meals": [
+    {
+     "type": "정식",
+     "items": [
+      {
+       "name": "방학중휴무"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2027-01-06",
+   "campus": "gudeok-bumin",
+   "restaurant": "bumin",
+   "meals": [
+    {
+     "type": "정식",
+     "items": [
+      {
+       "name": "정식",
+       "price": 7000,
+       "sides": [
+        "순두부찌개",
+        "탕수육*소스"
+       ],
+       "extras": [
+        {
+         "label": "셀프바",
+         "items": [
+          "비엔나메추리알조림",
+          "순대야채볶음",
+          "연근조림",
+          "치커리유자청무침",
+          "배추김치"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "일품",
+     "items": [
+      {
+       "name": "치즈오븐스파게티",
+       "price": 7500
       }
      ]
     }

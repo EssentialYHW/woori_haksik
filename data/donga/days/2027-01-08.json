@@ -1,0 +1,180 @@
+{
+ "date": "2027-01-08",
+ "school": "donga",
+ "entries": [
+  {
+   "date": "2027-01-08",
+   "campus": "seunghak",
+   "restaurant": "faculty",
+   "meals": [
+    {
+     "type": "정식",
+     "items": [
+      {
+       "name": "정식",
+       "price": 7000,
+       "sides": [
+        "청국장찌개",
+        "돈육고추장불고기"
+       ],
+       "extras": [
+        {
+         "label": "셀프바",
+         "items": [
+          "물만두/간장",
+          "한식잡채",
+          "오징어젓무말랭이무침",
+          "양배추쌈/양념장",
+          "배추김치"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "일품",
+     "items": [
+      {
+       "name": "잔치국수",
+       "price": 7500
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2027-01-08",
+   "campus": "seunghak",
+   "restaurant": "student",
+   "meals": [
+    {
+     "type": "정식",
+     "items": [
+      {
+       "name": "돼지국밥",
+       "price": 6500
+      },
+      {
+       "name": "얼큰국밥",
+       "price": 6500
+      },
+      {
+       "name": "순대국밥",
+       "price": 6500
+      },
+      {
+       "name": "(뚝)뚝배기소불고기/공기밥",
+       "price": 6500
+      },
+      {
+       "name": "명동칼국수/충무김밥",
+       "price": 6500
+      }
+     ]
+    },
+    {
+     "type": "일품",
+     "items": [
+      {
+       "name": "훈제오리샐러드",
+       "price": 5900
+      },
+      {
+       "name": "닭가슴살샐러드",
+       "price": 5900
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2027-01-08",
+   "campus": "seunghak",
+   "restaurant": "library",
+   "meals": [
+    {
+     "type": "정식",
+     "items": [
+      {
+       "name": "돈육김치찌개",
+       "price": 5000
+      },
+      {
+       "name": "돈육김치찌개/계란후라이밥",
+       "price": 5700
+      },
+      {
+       "name": "규카레동",
+       "price": 5400
+      },
+      {
+       "name": "등심돈까스",
+       "price": 5200
+      },
+      {
+       "name": "등심돈까스/미니투움바",
+       "price": 5900
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2027-01-08",
+   "campus": "gudeok-bumin",
+   "restaurant": "gudeok2",
+   "meals": [
+    {
+     "type": "정식",
+     "items": [
+      {
+       "name": "방학중휴무"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2027-01-08",
+   "campus": "gudeok-bumin",
+   "restaurant": "bumin",
+   "meals": [
+    {
+     "type": "정식",
+     "items": [
+      {
+       "name": "정식",
+       "price": 7000,
+       "sides": [
+        "청국장찌개",
+        "돈육고추장불고기"
+       ],
+       "extras": [
+        {
+         "label": "셀프바",
+         "items": [
+          "물만두/간장",
+          "한식잡채",
+          "오징어젓무말랭이무침",
+          "양배추쌈/양념장",
+          "배추김치"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "일품",
+     "items": [
+      {
+       "name": "잔치국수",
+       "price": 7500
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
